@@ -12,6 +12,9 @@ git clone https://github.com/uf-cise-os/reptilian-kernel.git
 2. Install the man-db package using `sudo apt-get install man-db`.
 
 ***
+## Adding a new boot message
+
+Look into `init/main.c` and add your modifications.
 
 ## Building and Installing a new Kernel
 
