@@ -21,9 +21,18 @@ git clone https://github.com/uf-cise-os/reptilian-kernel.git
 4. Install the new kernel modules using `sudo make modules_install`.
 5. Reboot.
 
+## Troubleshooting
+
+* `error: implicit declaration of function 'printf'`
+
+This error occurs because you are trying to use a function that does not exist in the kernel.
+Use `printk` instead.
+
+
 
 ***
 
 ## Making a man page
 
 1. Look into `/usr/share/man` for example man pages.
+2. Copy and edit another man page.
