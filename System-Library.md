@@ -73,7 +73,9 @@ Build the package using dpkg-buildpackage.
 ```bash
 DEB_BUILD_OPTIONS=nocheck dpkg-buildpackage -r'fakeroot --faked faked-tcp'
 ```
-Note: the fakeroot stuff is to overcome issues with the chroot.
+### Notes
+* the fakeroot stuff is to overcome issues with being inside a chroot without a proper SYSV
+* The nocheck option is used to skip tests, as some of them fail because of bugs in the bionic glibc.
 
 *Go grab a coffee or something, this build takes _FOREVER_....*
 
