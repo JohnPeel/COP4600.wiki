@@ -12,4 +12,4 @@ adb reboot
 ```
 
 ### Aliases
-Add ```alias reboot=adb reboot``` to ```~/.bashrc```
+Add ```alias reboot='adb reboot'``` to the end of ```~/.bashrc```
