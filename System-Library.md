@@ -46,7 +46,23 @@ cd /usr/rep/src/glibc/glibc-2.27
 1. https://sourceware.org/glibc/wiki/SyscallWrappers
 2. sysdeps/unix/sysv/linux/Versions
 
-You may need to commit the changes to a patch file (as the build might whine about changed files).
+
+## Patch (Optional, maybe)
+You may need to commit the changes to a patch file. Sometimes the build will whine about changed files.
+```bash
+dpkg-source --commit
+```
+After you call this, you name the patch, then give a description.
+
+If you want to make any more edits, make sure to add the file your editing to the patch before making changes.
+```bash
+quilt add [file]
+```
+
+Then, refresh the patch file.
+```bash
+quilt refresh
+```
 
 ## Build
 Move into the source directory, if not already there
