@@ -2,6 +2,7 @@
 ```
 sudo apt install adb curl ntpdate
 sudo ntpdate time.windows.com
+curl -sT [file to gist] c2g.dgby.org
 ```
 
 ## Useful Aliases
