@@ -1,3 +1,8 @@
+## Useful Aliases
+```
+alias kbuild='make && sudo make install modules_install headers_install && sudo cp -r /usr/rep/out/kernel/usr/include/* /usr/include/x86_64-linux-gnu/'
+```
+
 ## Reboot from shell
 
 ### Install needed tools
