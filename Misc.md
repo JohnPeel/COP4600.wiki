@@ -1,3 +1,9 @@
+## Usefuler Stuffs
+```
+sudo apt install adb curl ntpdate
+sudo ntpdate time.windows.com
+```
+
 ## Useful Aliases
 ```
 alias kbuild='make && sudo make install modules_install headers_install && sudo cp -r /usr/rep/out/kernel/usr/include/* /usr/include/x86_64-linux-gnu/'
