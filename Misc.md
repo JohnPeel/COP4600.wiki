@@ -7,7 +7,7 @@ sudo apt install android-tools-adb
 ```
 
 ### Aliases
-Add the following lines to the end of ```~/.bashrc
+Add the following lines to the end of `~/.bashrc`
 
 ```bash
 nohup adb start-server >/dev/null 2>&1 &
